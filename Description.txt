@@ -1,0 +1,1 @@
+Install smooth - a bar, home panel, Start and window switcher for Windows 11, written in Rust
